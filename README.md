@@ -267,10 +267,10 @@ Kiểm tra tính toàn vẹn manifest phát hành:
       <sub><code>@ThatsntSunday</code></sub>
     </td>
     <td align="center" width="165px">
-      <a href="https://github.com/Sysnetia">
+      <a href="https://github.com/Dumi66">
         <img src="https://wsrv.nl/?url=avatars.githubusercontent.com/u/183995389?v=4&w=100&h=100&fit=cover&mask=circle&bg=white" width="90px" alt="Sysnetia"/><br />
       </a>
-      <sub><code>@Sysnetia</code></sub>
+      <sub><code>@Dumi66</code></sub>
     </td>
   </tr>
 </table>
